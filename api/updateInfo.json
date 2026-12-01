@@ -266,7 +266,8 @@
 		{"id":"150602","desc":"BC 15.6 gacha/mission/dojo data/item/unit icons","ver":"072100","type":"bot"},
 		{"id":"150700","desc":"BC 15.7 contens","ver":"072200","type":"core"},
 		{"id":"150701","desc":"BC 15.7 enemy icons","ver":"072200","type":"android"},
-		{"id":"150702","desc":"BC 15.7 gacha/mission data/item/unit icons","ver":"072200","type":"bot"}
+		{"id":"150702","desc":"BC 15.7 gacha/mission data/item/unit icons","ver":"072200","type":"bot"},
+		{"id":"150703","desc":"BC 15.7.1/Fever assets","ver":"072200","type":core"}
 	],
 
 	"pc_libs": [
@@ -345,6 +346,7 @@
 	],
 
 	"pc_update":[
+		{"ver":50810,"desc":"This version featues 15.7 contents, aswell as QoL improvements to some view pages, custom background feature, borderless fullscreen, outline highlight text accessiblity option and bug fixes","isRelease":true},
 		{"ver":50809,"desc":"This version fixes 406 error on downloading files. This jar might have to be manually downloaded.","isRelease":true},
 		{"ver":50808,"desc":"This version updates russian lang, and fixes bugs.","isRelease":true},
 		{"ver":50807,"desc":"This version adds unit-side demon soul anim, and fixes bugs.","isRelease":true},

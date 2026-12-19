@@ -348,6 +348,7 @@
 	],
 
 	"pc_update":[
+		{"ver":50811,"desc":"This version features Custom atk Sound and Multi-Animation Attack support, new Lethargy and Summon options, Export Buttons to Info pages, new dire variables and bug fixes aswell as smaller additions","isRelease":true},
 		{"ver":50810,"desc":"This version featues 15.7 contents, aswell as QoL improvements to some view pages, custom background feature, borderless fullscreen, outline highlight text accessiblity option and bug fixes","isRelease":true},
 		{"ver":50809,"desc":"This version fixes 406 error on downloading files. This jar might have to be manually downloaded.","isRelease":true},
 		{"ver":50808,"desc":"This version updates russian lang, and fixes bugs.","isRelease":true},

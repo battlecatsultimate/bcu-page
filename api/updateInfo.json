@@ -269,7 +269,8 @@
 		{"id":"150702","desc":"BC 15.7 gacha/mission data/item/unit icons","ver":"072200","type":"bot"},
 		{"id":"150703","desc":"BC 15.7.1/Fever assets","ver":"072200","type":"core"},
 		{"id":"150704","desc":"Fix missing unit stats","ver":"072200","type":"core"},
-		{"id":"150705","desc":"text display and camera control ability icons","ver":"072300","type":"core"}
+		{"id":"150705","desc":"text display and camera control ability icons","ver":"072300","type":"core"},
+		{"id":"150706","desc":"BC 16.0 and 16.1 assets","ver":"072400","type":"core"}
 	],
 
 	"pc_libs": [

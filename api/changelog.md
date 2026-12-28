@@ -1,3 +1,5 @@
+(0001) 
+this is the changelog version number. increase it to add notification to main menu
 
 # BCU-5-8-13
 27.12.2026

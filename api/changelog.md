@@ -6,6 +6,8 @@ THIS IS A BIG OL TEST MESSAGE
 **EEE**
 ***EEE***
 
+[test image embed](https://cdn.discordapp.com/emojis/850103367265943612.webp?size=48&name=funnycat&lossless=true)
+
 
 # BCU-5-8-13
 27.12.2026

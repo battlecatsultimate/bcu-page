@@ -6,7 +6,7 @@ THIS IS A BIG OL TEST MESSAGE
 **EEE**
 ***EEE***
 
-[test image embed](https://static.wikitide.net/battlecatswiki/thumb/5/55/MS_Cat.png/150px-MS_Cat.png)
+![testttt](https://static.wikitide.net/battlecatswiki/thumb/5/55/MS_Cat.png/150px-MS_Cat.png)
 
 
 # BCU-5-8-13

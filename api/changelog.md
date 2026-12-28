@@ -6,7 +6,7 @@ THIS IS A BIG OL TEST MESSAGE
 **EEE**
 ***EEE***
 
-[test image embed](https://cdn.discordapp.com/emojis/850103367265943612.webp?size=48&name=funnycat&lossless=true)
+[test image embed](https://static.wikitide.net/battlecatswiki/thumb/5/55/MS_Cat.png/150px-MS_Cat.png)
 
 
 # BCU-5-8-13
